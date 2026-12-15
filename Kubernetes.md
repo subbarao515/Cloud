@@ -1,6 +1,35 @@
 ### Kubernetes   
 Kubernetes also known as K8s, is an open-source system for automating **deployment, scaling, and management of containerized applications**
 
+# Kubernetes Architecture Summary
+
+Kubernetes uses a **master-worker architecture** to manage containerized applications across a cluster.
+
+## Master Node (Control Plane)
+Orchestrates the cluster:
+- **API Server** – Frontend for the cluster's shared state
+- **etcd** – Key-value store for cluster data
+- **Scheduler** – Assigns pods to nodes
+- **Controller Manager** – Maintains the desired state
+
+## Worker Nodes
+Run the applications:
+- **Kubelet** – Ensures containers are running in a Pod
+- **Kube-proxy** – Manages network communication between Pods
+- **Container Runtime** – Runs containers (e.g., containerd, CRI-O)
+
+## Pods
+The smallest deployable unit in Kubernetes, hosting one or more containers.
+
+# Helm Summary
+
+Helm is the **package manager for Kubernetes**. It simplifies managing Kubernetes environments by packaging configurations into reusable **Helm charts** that define, install, and upgrade applications.
+
+## What is a Helm Chart?
+A Helm chart contains the files needed to deploy a Kubernetes application. Charts:
+- Manage dependencies
+- Provide version control
+- Make deployments consistent across environments
 
 ### Issues and Fixes
 **unable to resolve the current Docker CLI context "default": context "default": context not found**
