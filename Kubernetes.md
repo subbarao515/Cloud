@@ -109,6 +109,21 @@ Cilium → eBPF powered networking and security for Kubernetes clusters.
 Velero → Backup and restore tool for Kubernetes clusters.
 
 Falco → Security tool to detect runtime threats.
-  
 
 
+# Key Differences Between Docker and Kubernetes
+
+| Aspect     | Docker                                                                                                                                              | Kubernetes                                                                                                                                                  |
+|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Scope      | Primarily focused on creating, deploying, and running individual containers.                                                                        | Designed for orchestrating and managing large numbers of containers across multiple nodes in a cluster.                                                     |
+| Components | Consists of Docker Engine and Docker CLI.                                                                                                           | Made up of various components such as the API server, scheduler, controller manager, etc., which work together to manage containerized applications.        |
+| Scaling    | Can manage containers on a single host.                                                                                                             | Can scale applications across multiple nodes, providing high availability and fault tolerance.                                                              |
+| Networking | Provides several networking modes, including bridge, host, and overlay networks (the latter enabling multi-host communication, especially with Docker Swarm). | Enforces a flat networking model in which every Pod has a unique IP and can communicate directly with any other Pod across all nodes, with no NAT required. |
+
+# Key Components of Kubernetes
+
+- **Pods:** The smallest and simplest Kubernetes object. A Pod represents a single instance of a running process in your cluster.
+- **Nodes:** Worker machines in Kubernetes, which can be either virtual or physical.
+- **Clusters:** A set of nodes grouped together that Kubernetes manages as a single entity.
+- **Services:** An abstraction that defines a logical set of Pods and a policy for accessing them.
+- **Deployments:** A higher-level abstraction that manages pods and replica sets, ensuring that the specified number of pods are running at all times.
